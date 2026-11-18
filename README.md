@@ -1,4 +1,10 @@
-# NotebookLM Showcase
+﻿# NotebookLM Showcase
+
+<div align="center">
+  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
+  <p><strong>Arckhé AI</strong></p>
+</div>
+
 
 Plataforma publica e simples para publicar conteudos criados no NotebookLM, hospedada no Vercel.
 
@@ -35,3 +41,10 @@ coverImage:
 ---
 # Corpo em markdown
 ```
+
+---
+
+<div align="center">
+  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
+  <p><strong>Arckhé AI</strong></p>
+</div>
