@@ -22,8 +22,8 @@ Dicas principais:
 - Exportar/importar profile quando precisar mover ambiente entre maquinas.
 - Em troubleshooting, recriar profile/config pode ser mais rapido que ajustes pontuais.
 
-## 3) inematds/mcp-notebooklm (este projeto)
-Repo: https://github.com/inematds/mcp-notebooklm
+## 3) linnoff88-dev/mcp-notebooklm (este projeto)
+Repo: https://github.com/linnoff88-dev/mcp-notebooklm
 
 Dicas principais:
 - Arquitetura simples e robusta para Vercel: `content/*.md` -> GitHub -> deploy automatico.
