@@ -23,7 +23,7 @@ Dicas principais:
 - Em troubleshooting, recriar profile/config pode ser mais rapido que ajustes pontuais.
 
 ## 3) linnoff88-dev/mcp-notebooklm (este projeto)
-Repo: https://github.com/linnoff88-dev/mcp-notebooklm
+Repo: https://github.com/linnoff88-dev/arckhe-mcp-notebooklm
 
 Dicas principais:
 - Arquitetura simples e robusta para Vercel: `content/*.md` -> GitHub -> deploy automatico.

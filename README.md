@@ -1,10 +1,6 @@
-﻿# NotebookLM Showcase
+[![arckhe-mcp-notebooklm — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-mcp-notebooklm/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
-
+# NotebookLM Showcase
 
 Plataforma publica e simples para publicar conteudos criados no NotebookLM, hospedada no Vercel.
 
@@ -41,10 +37,3 @@ coverImage:
 ---
 # Corpo em markdown
 ```
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
