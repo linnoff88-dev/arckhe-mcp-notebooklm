@@ -1,4 +1,4 @@
-[![arckhe-mcp-notebooklm — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-mcp-notebooklm/)
+[![arckhe-mcp-notebooklm — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-mcp-notebooklm/guia/)
 
 # NotebookLM Showcase
 
